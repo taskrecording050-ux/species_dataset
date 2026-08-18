@@ -1,0 +1,371 @@
+image_id,actual_species,predicted_species,confidence,camera_site,night_shot
+IMG-00001,Coyote,Coyote,0.62,Site-B,True
+IMG-00309,White-tailed Deer,White-tailed Deer,0.71,Site-B,True
+IMG-00026,Coyote,Coyote,0.9,Site-D,False
+IMG-00080,Grey Fox,Grey Fox,0.63,Site-C,False
+IMG-00167,Red Fox,Red Fox,0.74,Site-B,True
+IMG-00054,Coyote,Coyote,0.9,Site-A,False
+IMG-00097,Grey Fox,Grey Fox,0.71,Site-D,True
+IMG-00090,Grey Fox,Grey Fox,0.84,Site-B,True
+IMG-00038,Coyote,Grey Fox,0.82,Site-D,True
+IMG-00269,White-tailed Deer,White-tailed Deer,0.55,Site-C,False
+IMG-00067,Coyote,Coyote,0.95,Site-B,True
+IMG-00012,Coyote,Coyote,0.87,Site-A,True
+IMG-00005,Coyote,Coyote,0.76,Site-C,True
+IMG-00303,White-tailed Deer,White-tailed Deer,0.95,Site-C,False
+IMG-00358,Raccoon,Raccoon,0.9,Site-D,False
+IMG-00357,Raccoon,Raccoon,0.91,Site-B,True
+IMG-00360,Raccoon,Raccoon,0.91,Site-B,True
+IMG-00112,Grey Fox,Grey Fox,0.76,Site-B,True
+IMG-00243,White-tailed Deer,White-tailed Deer,0.61,Site-B,True
+IMG-00060,Coyote,Grey Fox,0.91,Site-D,True
+IMG-00159,Red Fox,Red Fox,0.7,Site-D,True
+IMG-00352,Raccoon,Raccoon,0.92,Site-A,True
+IMG-00009,Coyote,Coyote,0.83,Site-B,True
+IMG-00220,Bobcat,Bobcat,0.66,Site-C,True
+IMG-00105,Grey Fox,Grey Fox,0.84,Site-C,True
+IMG-00336,Raccoon,Bobcat,0.7,Site-D,True
+IMG-00276,White-tailed Deer,White-tailed Deer,0.96,Site-A,True
+IMG-00115,Grey Fox,Grey Fox,0.73,Site-B,True
+IMG-00031,Coyote,Grey Fox,0.89,Site-A,True
+IMG-00196,Bobcat,Bobcat,0.93,Site-C,False
+IMG-00182,Bobcat,Bobcat,0.91,Site-D,True
+IMG-00190,Bobcat,Bobcat,0.8,Site-A,True
+IMG-00096,Grey Fox,Grey Fox,0.89,Site-B,True
+IMG-00056,Coyote,Coyote,0.76,Site-D,True
+IMG-00045,Coyote,Coyote,0.87,Site-D,False
+IMG-00147,Red Fox,Red Fox,0.64,Site-D,True
+IMG-00273,White-tailed Deer,White-tailed Deer,0.86,Site-B,False
+IMG-00139,Red Fox,Red Fox,0.92,Site-C,True
+IMG-00262,White-tailed Deer,White-tailed Deer,0.56,Site-B,False
+IMG-00280,White-tailed Deer,White-tailed Deer,0.62,Site-D,True
+IMG-00279,White-tailed Deer,White-tailed Deer,0.93,Site-D,True
+IMG-00152,Red Fox,Red Fox,0.57,Site-A,True
+IMG-00051,Coyote,Coyote,0.65,Site-A,False
+IMG-00018,Coyote,Coyote,0.68,Site-C,True
+IMG-00335,Raccoon,Raccoon,0.85,Site-B,True
+IMG-00234,White-tailed Deer,White-tailed Deer,0.57,Site-D,True
+IMG-00085,Grey Fox,Grey Fox,0.69,Site-C,True
+IMG-00186,Bobcat,Bobcat,0.88,Site-A,False
+IMG-00285,White-tailed Deer,White-tailed Deer,0.9,Site-D,False
+IMG-00073,Grey Fox,Grey Fox,0.97,Site-A,True
+IMG-00108,Grey Fox,Grey Fox,0.97,Site-C,True
+IMG-00142,Red Fox,Red Fox,0.98,Site-B,True
+IMG-00238,White-tailed Deer,White-tailed Deer,0.61,Site-C,True
+IMG-00057,Coyote,Coyote,0.58,Site-A,True
+IMG-00320,Raccoon,Raccoon,0.82,Site-C,False
+IMG-00121,Grey Fox,Grey Fox,0.96,Site-C,False
+IMG-00136,Red Fox,Red Fox,0.86,Site-A,False
+IMG-00126,Red Fox,Red Fox,0.74,Site-B,True
+IMG-00252,White-tailed Deer,Coyote,0.81,Site-D,True
+IMG-00342,Raccoon,Raccoon,0.91,Site-B,True
+IMG-00264,White-tailed Deer,White-tailed Deer,0.58,Site-B,True
+IMG-00325,Raccoon,Raccoon,0.75,Site-D,False
+IMG-00163,Red Fox,Red Fox,0.97,Site-D,True
+IMG-00244,White-tailed Deer,Raccoon,0.65,Site-B,True
+IMG-00298,White-tailed Deer,White-tailed Deer,0.83,Site-C,False
+IMG-00225,White-tailed Deer,White-tailed Deer,0.91,Site-C,True
+IMG-00154,Red Fox,Red Fox,0.74,Site-A,True
+IMG-00172,Red Fox,Red Fox,0.78,Site-A,False
+IMG-00194,Bobcat,Bobcat,0.87,Site-A,True
+IMG-00274,White-tailed Deer,White-tailed Deer,0.89,Site-A,False
+IMG-00199,Bobcat,Bobcat,0.58,Site-A,True
+IMG-00211,Bobcat,Bobcat,0.68,Site-A,True
+IMG-00346,Raccoon,Raccoon,0.75,Site-D,True
+IMG-00127,Red Fox,Red Fox,0.94,Site-C,True
+IMG-00093,Grey Fox,Red Fox,0.94,Site-D,True
+IMG-00345,Raccoon,Raccoon,0.92,Site-C,True
+IMG-00312,Raccoon,Raccoon,0.91,Site-A,True
+IMG-00343,Raccoon,Raccoon,0.55,Site-D,False
+IMG-00344,Raccoon,Raccoon,0.86,Site-D,True
+IMG-00138,Red Fox,Red Fox,0.7,Site-A,False
+IMG-00338,Raccoon,Raccoon,0.73,Site-D,False
+IMG-00166,Red Fox,Red Fox,0.85,Site-C,False
+IMG-00232,White-tailed Deer,White-tailed Deer,0.97,Site-C,True
+IMG-00359,Raccoon,Raccoon,0.96,Site-C,True
+IMG-00282,White-tailed Deer,White-tailed Deer,0.73,Site-B,True
+IMG-00160,Red Fox,Coyote,0.62,Site-A,True
+IMG-00176,Bobcat,Bobcat,0.85,Site-A,True
+IMG-00253,White-tailed Deer,White-tailed Deer,0.63,Site-A,False
+IMG-00079,Grey Fox,Grey Fox,0.73,Site-B,False
+IMG-00074,Grey Fox,Grey Fox,0.56,Site-B,True
+IMG-00213,Bobcat,Bobcat,0.58,Site-B,False
+IMG-00251,White-tailed Deer,White-tailed Deer,0.92,Site-B,False
+IMG-00349,Raccoon,Raccoon,0.88,Site-B,True
+IMG-00302,White-tailed Deer,White-tailed Deer,0.93,Site-B,True
+IMG-00293,White-tailed Deer,White-tailed Deer,0.62,Site-D,True
+IMG-00042,Coyote,Grey Fox,0.88,Site-C,True
+IMG-00210,Bobcat,Bobcat,0.67,Site-D,True
+IMG-00110,Grey Fox,Grey Fox,0.57,Site-A,False
+IMG-00347,Raccoon,Raccoon,0.6,Site-C,True
+IMG-00222,White-tailed Deer,White-tailed Deer,0.94,Site-A,True
+IMG-00219,Bobcat,Bobcat,0.96,Site-A,True
+IMG-00070,Coyote,Coyote,0.69,Site-B,True
+IMG-00178,Bobcat,Bobcat,0.66,Site-B,True
+IMG-00098,Grey Fox,Grey Fox,0.59,Site-C,True
+IMG-00033,Coyote,Coyote,0.69,Site-A,True
+IMG-00004,Coyote,Coyote,0.62,Site-A,True
+IMG-00235,White-tailed Deer,White-tailed Deer,0.57,Site-D,True
+IMG-00014,Coyote,Coyote,0.91,Site-A,True
+IMG-00236,White-tailed Deer,White-tailed Deer,0.86,Site-C,False
+IMG-00198,Bobcat,Bobcat,0.58,Site-A,False
+IMG-00132,Red Fox,Red Fox,0.77,Site-B,True
+IMG-00240,White-tailed Deer,White-tailed Deer,0.59,Site-D,False
+IMG-00212,Bobcat,Bobcat,0.68,Site-A,True
+IMG-00023,Coyote,Red Fox,0.69,Site-B,True
+IMG-00065,Coyote,Coyote,0.93,Site-A,True
+IMG-00214,Bobcat,Bobcat,0.66,Site-D,False
+IMG-00209,Bobcat,Bobcat,0.7,Site-C,False
+IMG-00332,Raccoon,Raccoon,0.92,Site-C,True
+IMG-00226,White-tailed Deer,White-tailed Deer,0.61,Site-D,False
+IMG-00322,Raccoon,Raccoon,0.77,Site-A,True
+IMG-00034,Coyote,Coyote,0.56,Site-D,True
+IMG-00091,Grey Fox,Grey Fox,0.57,Site-B,True
+IMG-00258,White-tailed Deer,White-tailed Deer,0.58,Site-A,True
+IMG-00111,Grey Fox,Coyote,0.69,Site-B,True
+IMG-00208,Bobcat,Bobcat,0.94,Site-C,True
+IMG-00291,White-tailed Deer,White-tailed Deer,0.81,Site-A,True
+IMG-00300,White-tailed Deer,White-tailed Deer,0.81,Site-B,True
+IMG-00164,Red Fox,Red Fox,0.74,Site-D,True
+IMG-00223,White-tailed Deer,White-tailed Deer,0.87,Site-B,False
+IMG-00195,Bobcat,Bobcat,0.67,Site-B,False
+IMG-00188,Bobcat,Bobcat,0.61,Site-A,True
+IMG-00101,Grey Fox,Grey Fox,0.8,Site-B,True
+IMG-00053,Coyote,Grey Fox,0.76,Site-A,False
+IMG-00169,Red Fox,Red Fox,0.56,Site-B,False
+IMG-00089,Grey Fox,Grey Fox,0.86,Site-D,True
+IMG-00035,Coyote,Coyote,0.75,Site-D,False
+IMG-00261,White-tailed Deer,White-tailed Deer,0.8,Site-B,False
+IMG-00046,Coyote,Coyote,0.79,Site-A,True
+IMG-00246,White-tailed Deer,White-tailed Deer,0.78,Site-B,True
+IMG-00095,Grey Fox,Grey Fox,0.63,Site-B,True
+IMG-00260,White-tailed Deer,White-tailed Deer,0.74,Site-B,True
+IMG-00288,White-tailed Deer,White-tailed Deer,0.66,Site-D,True
+IMG-00155,Red Fox,Red Fox,0.95,Site-A,False
+IMG-00183,Bobcat,Bobcat,0.88,Site-B,True
+IMG-00094,Grey Fox,Grey Fox,0.62,Site-A,False
+IMG-00297,White-tailed Deer,White-tailed Deer,0.75,Site-D,True
+IMG-00114,Grey Fox,Coyote,0.78,Site-D,True
+IMG-00072,Grey Fox,Bobcat,0.92,Site-B,True
+IMG-00013,Coyote,Coyote,0.63,Site-D,False
+IMG-00150,Red Fox,Red Fox,0.8,Site-A,True
+IMG-00287,White-tailed Deer,White-tailed Deer,0.77,Site-D,True
+IMG-00204,Bobcat,Bobcat,0.58,Site-B,True
+IMG-00063,Coyote,Coyote,0.75,Site-C,True
+IMG-00027,Coyote,Coyote,0.74,Site-C,True
+IMG-00133,Red Fox,Red Fox,0.86,Site-B,False
+IMG-00078,Grey Fox,Grey Fox,0.81,Site-C,True
+IMG-00140,Red Fox,Red Fox,0.96,Site-C,True
+IMG-00130,Red Fox,Red Fox,0.63,Site-D,False
+IMG-00247,White-tailed Deer,White-tailed Deer,0.93,Site-D,True
+IMG-00306,White-tailed Deer,White-tailed Deer,0.67,Site-D,True
+IMG-00351,Raccoon,Raccoon,0.63,Site-A,True
+IMG-00367,Raccoon,Raccoon,0.71,Site-C,False
+IMG-00024,Coyote,Coyote,0.79,Site-A,True
+IMG-00217,Bobcat,Bobcat,0.57,Site-A,True
+IMG-00248,White-tailed Deer,White-tailed Deer,0.86,Site-B,True
+IMG-00088,Grey Fox,Coyote,0.93,Site-A,False
+IMG-00081,Grey Fox,Grey Fox,0.89,Site-D,True
+IMG-00043,Coyote,Coyote,0.81,Site-C,True
+IMG-00330,Raccoon,Raccoon,0.81,Site-D,True
+IMG-00120,Grey Fox,Grey Fox,0.68,Site-D,True
+IMG-00239,White-tailed Deer,White-tailed Deer,0.9,Site-C,False
+IMG-00229,White-tailed Deer,White-tailed Deer,0.8,Site-D,True
+IMG-00284,White-tailed Deer,White-tailed Deer,0.83,Site-B,True
+IMG-00143,Red Fox,Red Fox,0.91,Site-D,True
+IMG-00307,White-tailed Deer,White-tailed Deer,0.57,Site-D,True
+IMG-00355,Raccoon,Raccoon,0.63,Site-A,True
+IMG-00319,Raccoon,Bobcat,0.95,Site-C,True
+IMG-00084,Grey Fox,Grey Fox,0.78,Site-C,True
+IMG-00083,Grey Fox,Grey Fox,0.74,Site-D,True
+IMG-00233,White-tailed Deer,White-tailed Deer,0.73,Site-C,True
+IMG-00117,Grey Fox,Grey Fox,0.59,Site-A,True
+IMG-00263,White-tailed Deer,White-tailed Deer,0.9,Site-C,True
+IMG-00002,Coyote,Coyote,0.78,Site-B,True
+IMG-00334,Raccoon,Raccoon,0.72,Site-B,True
+IMG-00104,Grey Fox,Grey Fox,0.92,Site-A,True
+IMG-00006,Coyote,Coyote,0.81,Site-B,True
+IMG-00149,Red Fox,Red Fox,0.56,Site-C,True
+IMG-00315,Raccoon,Raccoon,0.56,Site-C,False
+IMG-00129,Red Fox,Red Fox,0.98,Site-B,True
+IMG-00337,Raccoon,Raccoon,0.73,Site-A,True
+IMG-00146,Red Fox,Red Fox,0.74,Site-A,True
+IMG-00165,Red Fox,Red Fox,0.81,Site-C,True
+IMG-00333,Raccoon,Raccoon,0.72,Site-A,True
+IMG-00314,Raccoon,Raccoon,0.62,Site-B,True
+IMG-00058,Coyote,Grey Fox,0.8,Site-C,True
+IMG-00066,Coyote,Coyote,0.7,Site-C,True
+IMG-00301,White-tailed Deer,White-tailed Deer,0.83,Site-C,True
+IMG-00369,Raccoon,Raccoon,0.95,Site-A,False
+IMG-00077,Grey Fox,Grey Fox,0.59,Site-D,True
+IMG-00040,Coyote,Coyote,0.91,Site-D,True
+IMG-00180,Bobcat,Bobcat,0.76,Site-C,False
+IMG-00228,White-tailed Deer,White-tailed Deer,0.56,Site-C,False
+IMG-00370,Raccoon,Raccoon,0.82,Site-C,True
+IMG-00290,White-tailed Deer,White-tailed Deer,0.57,Site-A,False
+IMG-00025,Coyote,Red Fox,0.72,Site-B,True
+IMG-00329,Raccoon,Raccoon,0.84,Site-B,False
+IMG-00318,Raccoon,Raccoon,0.9,Site-B,False
+IMG-00202,Bobcat,Bobcat,0.97,Site-D,True
+IMG-00242,White-tailed Deer,White-tailed Deer,0.88,Site-D,False
+IMG-00028,Coyote,Coyote,0.83,Site-A,False
+IMG-00257,White-tailed Deer,White-tailed Deer,0.77,Site-C,False
+IMG-00304,White-tailed Deer,White-tailed Deer,0.71,Site-C,True
+IMG-00157,Red Fox,Red Fox,0.55,Site-A,True
+IMG-00187,Bobcat,Bobcat,0.63,Site-D,True
+IMG-00278,White-tailed Deer,White-tailed Deer,0.6,Site-A,False
+IMG-00339,Raccoon,Raccoon,0.73,Site-D,True
+IMG-00295,White-tailed Deer,White-tailed Deer,0.74,Site-B,True
+IMG-00289,White-tailed Deer,White-tailed Deer,0.95,Site-A,True
+IMG-00281,White-tailed Deer,White-tailed Deer,0.95,Site-D,True
+IMG-00203,Bobcat,Bobcat,0.73,Site-B,True
+IMG-00259,White-tailed Deer,White-tailed Deer,0.64,Site-C,True
+IMG-00365,Raccoon,Raccoon,0.93,Site-B,True
+IMG-00241,White-tailed Deer,White-tailed Deer,0.97,Site-C,False
+IMG-00107,Grey Fox,Grey Fox,0.92,Site-B,True
+IMG-00068,Coyote,Grey Fox,0.92,Site-A,False
+IMG-00255,White-tailed Deer,White-tailed Deer,0.82,Site-A,True
+IMG-00267,White-tailed Deer,White-tailed Deer,0.64,Site-C,True
+IMG-00173,Red Fox,Red Fox,0.92,Site-C,True
+IMG-00324,Raccoon,Raccoon,0.67,Site-A,True
+IMG-00118,Grey Fox,Grey Fox,0.66,Site-A,True
+IMG-00122,Grey Fox,Coyote,0.74,Site-B,False
+IMG-00215,Bobcat,Bobcat,0.93,Site-B,False
+IMG-00197,Bobcat,Bobcat,0.79,Site-D,True
+IMG-00364,Raccoon,White-tailed Deer,0.78,Site-A,True
+IMG-00041,Coyote,Coyote,0.87,Site-B,False
+IMG-00069,Coyote,Coyote,0.57,Site-D,True
+IMG-00177,Bobcat,Bobcat,0.59,Site-D,True
+IMG-00286,White-tailed Deer,White-tailed Deer,0.9,Site-C,False
+IMG-00348,Raccoon,Raccoon,0.74,Site-D,True
+IMG-00071,Grey Fox,Grey Fox,0.72,Site-B,True
+IMG-00102,Grey Fox,Coyote,0.89,Site-D,False
+IMG-00366,Raccoon,Raccoon,0.91,Site-A,True
+IMG-00181,Bobcat,Bobcat,0.93,Site-C,True
+IMG-00283,White-tailed Deer,White-tailed Deer,0.57,Site-C,True
+IMG-00179,Bobcat,Bobcat,0.78,Site-D,True
+IMG-00036,Coyote,Coyote,0.69,Site-B,True
+IMG-00125,Grey Fox,Grey Fox,0.85,Site-B,True
+IMG-00308,White-tailed Deer,White-tailed Deer,0.95,Site-D,True
+IMG-00011,Coyote,Coyote,0.79,Site-B,False
+IMG-00356,Raccoon,Raccoon,0.59,Site-A,True
+IMG-00055,Coyote,Coyote,0.69,Site-D,False
+IMG-00254,White-tailed Deer,White-tailed Deer,0.58,Site-B,True
+IMG-00275,White-tailed Deer,White-tailed Deer,0.79,Site-B,True
+IMG-00326,Raccoon,Raccoon,0.67,Site-B,True
+IMG-00299,White-tailed Deer,White-tailed Deer,0.64,Site-D,True
+IMG-00128,Red Fox,Red Fox,0.73,Site-B,True
+IMG-00141,Red Fox,Red Fox,0.71,Site-A,False
+IMG-00327,Raccoon,Raccoon,0.69,Site-A,True
+IMG-00030,Coyote,Grey Fox,0.64,Site-B,True
+IMG-00131,Red Fox,Red Fox,0.86,Site-B,True
+IMG-00061,Coyote,Coyote,0.91,Site-A,False
+IMG-00206,Bobcat,Bobcat,0.62,Site-A,True
+IMG-00015,Coyote,Coyote,0.62,Site-B,True
+IMG-00296,White-tailed Deer,White-tailed Deer,0.88,Site-B,True
+IMG-00185,Bobcat,Bobcat,0.97,Site-B,True
+IMG-00189,Bobcat,Bobcat,0.63,Site-C,True
+IMG-00363,Raccoon,Raccoon,0.56,Site-A,True
+IMG-00193,Bobcat,Bobcat,0.87,Site-A,True
+IMG-00237,White-tailed Deer,White-tailed Deer,0.77,Site-D,True
+IMG-00158,Red Fox,Red Fox,0.75,Site-D,True
+IMG-00050,Coyote,Coyote,0.95,Site-A,False
+IMG-00205,Bobcat,Bobcat,0.57,Site-B,True
+IMG-00151,Red Fox,Red Fox,0.84,Site-B,False
+IMG-00265,White-tailed Deer,White-tailed Deer,0.71,Site-B,True
+IMG-00313,Raccoon,Raccoon,0.77,Site-C,True
+IMG-00191,Bobcat,Bobcat,0.58,Site-D,True
+IMG-00162,Red Fox,Red Fox,0.68,Site-A,True
+IMG-00075,Grey Fox,Grey Fox,0.81,Site-B,True
+IMG-00145,Red Fox,Red Fox,0.67,Site-D,True
+IMG-00170,Red Fox,Red Fox,0.87,Site-C,True
+IMG-00100,Grey Fox,Grey Fox,0.77,Site-A,True
+IMG-00331,Raccoon,Raccoon,0.78,Site-C,True
+IMG-00016,Coyote,Grey Fox,0.8,Site-C,True
+IMG-00044,Coyote,Bobcat,0.94,Site-D,True
+IMG-00059,Coyote,Coyote,0.88,Site-B,False
+IMG-00292,White-tailed Deer,White-tailed Deer,0.57,Site-C,False
+IMG-00168,Red Fox,Red Fox,0.73,Site-D,True
+IMG-00221,White-tailed Deer,White-tailed Deer,0.7,Site-C,True
+IMG-00175,Red Fox,Red Fox,0.57,Site-C,True
+IMG-00268,White-tailed Deer,White-tailed Deer,0.94,Site-B,True
+IMG-00076,Grey Fox,Grey Fox,0.79,Site-D,True
+IMG-00148,Red Fox,Red Fox,0.82,Site-D,False
+IMG-00368,Raccoon,Raccoon,0.65,Site-A,True
+IMG-00256,White-tailed Deer,White-tailed Deer,0.75,Site-D,False
+IMG-00007,Coyote,Grey Fox,0.71,Site-C,True
+IMG-00153,Red Fox,Red Fox,0.82,Site-A,False
+IMG-00227,White-tailed Deer,White-tailed Deer,0.72,Site-B,True
+IMG-00216,Bobcat,White-tailed Deer,0.95,Site-C,True
+IMG-00099,Grey Fox,Grey Fox,0.75,Site-A,True
+IMG-00249,White-tailed Deer,White-tailed Deer,0.71,Site-D,True
+IMG-00277,White-tailed Deer,White-tailed Deer,0.92,Site-A,True
+IMG-00106,Grey Fox,Grey Fox,0.81,Site-B,True
+IMG-00184,Bobcat,Bobcat,0.7,Site-A,True
+IMG-00245,White-tailed Deer,White-tailed Deer,0.84,Site-C,True
+IMG-00250,White-tailed Deer,White-tailed Deer,0.74,Site-D,True
+IMG-00119,Grey Fox,Grey Fox,0.91,Site-B,True
+IMG-00207,Bobcat,Bobcat,0.96,Site-A,True
+IMG-00113,Grey Fox,Grey Fox,0.81,Site-D,True
+IMG-00017,Coyote,Grey Fox,0.8,Site-D,True
+IMG-00305,White-tailed Deer,White-tailed Deer,0.89,Site-C,True
+IMG-00020,Coyote,Coyote,0.76,Site-B,True
+IMG-00231,White-tailed Deer,White-tailed Deer,0.96,Site-C,False
+IMG-00008,Coyote,Coyote,0.9,Site-D,True
+IMG-00161,Red Fox,Red Fox,0.79,Site-B,True
+IMG-00135,Red Fox,Red Fox,0.83,Site-A,True
+IMG-00047,Coyote,Coyote,0.72,Site-C,True
+IMG-00123,Grey Fox,Coyote,0.97,Site-B,True
+IMG-00311,Raccoon,Raccoon,0.71,Site-A,True
+IMG-00039,Coyote,Grey Fox,0.68,Site-C,True
+IMG-00294,White-tailed Deer,White-tailed Deer,0.62,Site-B,False
+IMG-00092,Grey Fox,Grey Fox,0.81,Site-A,True
+IMG-00354,Raccoon,Raccoon,0.71,Site-D,True
+IMG-00218,Bobcat,Bobcat,0.74,Site-C,True
+IMG-00124,Grey Fox,Coyote,0.69,Site-A,True
+IMG-00037,Coyote,Coyote,0.63,Site-A,True
+IMG-00200,Bobcat,Bobcat,0.71,Site-A,True
+IMG-00003,Coyote,Grey Fox,0.83,Site-A,True
+IMG-00321,Raccoon,Raccoon,0.94,Site-D,True
+IMG-00048,Coyote,Coyote,0.69,Site-C,False
+IMG-00224,White-tailed Deer,White-tailed Deer,0.96,Site-B,True
+IMG-00029,Coyote,Coyote,0.93,Site-B,True
+IMG-00201,Bobcat,Bobcat,0.63,Site-B,True
+IMG-00022,Coyote,Coyote,0.84,Site-B,False
+IMG-00174,Red Fox,Red Fox,0.88,Site-C,False
+IMG-00021,Coyote,Coyote,0.93,Site-A,False
+IMG-00032,Coyote,Grey Fox,0.57,Site-C,True
+IMG-00087,Grey Fox,Grey Fox,0.73,Site-D,True
+IMG-00064,Coyote,Raccoon,0.63,Site-C,True
+IMG-00272,White-tailed Deer,White-tailed Deer,0.92,Site-A,True
+IMG-00082,Grey Fox,Grey Fox,0.95,Site-A,True
+IMG-00230,White-tailed Deer,White-tailed Deer,0.84,Site-A,True
+IMG-00010,Coyote,Coyote,0.79,Site-D,False
+IMG-00323,Raccoon,Raccoon,0.72,Site-C,True
+IMG-00171,Red Fox,Red Fox,0.8,Site-B,True
+IMG-00353,Raccoon,Bobcat,0.88,Site-D,True
+IMG-00328,Raccoon,Raccoon,0.94,Site-D,True
+IMG-00310,White-tailed Deer,White-tailed Deer,0.94,Site-A,True
+IMG-00052,Coyote,Coyote,0.56,Site-B,True
+IMG-00266,White-tailed Deer,White-tailed Deer,0.61,Site-A,True
+IMG-00103,Grey Fox,Grey Fox,0.94,Site-D,True
+IMG-00271,White-tailed Deer,White-tailed Deer,0.68,Site-D,True
+IMG-00019,Coyote,Coyote,0.96,Site-B,True
+IMG-00316,Raccoon,Raccoon,0.61,Site-C,False
+IMG-00350,Raccoon,Raccoon,0.98,Site-D,True
+IMG-00144,Red Fox,Red Fox,0.97,Site-C,True
+IMG-00062,Coyote,Coyote,0.86,Site-A,True
+IMG-00270,White-tailed Deer,White-tailed Deer,0.86,Site-B,True
+IMG-00109,Grey Fox,Red Fox,0.91,Site-D,True
+IMG-00156,Red Fox,Red Fox,0.69,Site-A,True
+IMG-00116,Grey Fox,Coyote,0.89,Site-C,True
+IMG-00317,Raccoon,Raccoon,0.8,Site-A,True
+IMG-00086,Grey Fox,Grey Fox,0.63,Site-A,False
+IMG-00049,Coyote,Coyote,0.73,Site-B,False
+IMG-00192,Bobcat,Bobcat,0.57,Site-A,True
+IMG-00361,Raccoon,Raccoon,0.76,Site-A,True
+IMG-00340,Raccoon,Raccoon,0.92,Site-A,True
+IMG-00137,Red Fox,Red Fox,0.76,Site-B,True
+IMG-00134,Red Fox,Red Fox,0.9,Site-C,False
+IMG-00362,Raccoon,Raccoon,0.7,Site-D,False
+IMG-00341,Raccoon,Raccoon,0.84,Site-B,True
